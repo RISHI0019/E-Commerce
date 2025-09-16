@@ -1,0 +1,173 @@
+
+/* Dark Theme CSS for Ecommerceapp */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap');
+
+body {
+  font-family: 'Poppins', sans-serif;
+  margin: 0;
+  padding: 0;
+  background: linear-gradient(180deg, #0d0d0d, #1a1a1a);
+  color: black;
+}
+
+header, nav, footer {
+  background: linear-gradient(90deg, #0f0f0f, #1c1c1c);
+  padding: 15px;
+  text-align: center;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.6);
+}
+
+a {
+  color: #9a7cff;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+a:hover {
+  color: #6ad1ff;
+  text-shadow: 0 0 8px #6ad1ff;
+}
+
+button, .btn {
+  background: linear-gradient(90deg, #6a11cb, #2575fc);
+  border: none;
+  padding: 10px 20px;
+  border-radius: 25px;
+  color: white;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+button:hover, .btn:hover {
+  box-shadow: 0 0 15px #2575fc;
+  transform: translateY(-2px);
+}
+
+.card {
+  background: #1e1e1e;
+  border-radius: 15px;
+  padding: 15px;
+  margin: 15px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.6);
+  transition: 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  border: 1px solid #6a11cb;
+}
+
+input, select, textarea {
+  background: #2a2a2a;
+  border: 1px solid #444;
+  padding: 10px;
+  border-radius: 8px;
+  color: #eee;
+  width: 100%;
+}
+
+input:focus, select:focus, textarea:focus {
+  outline: none;
+  border: 1px solid #6a11cb;
+  box-shadow: 0 0 8px #6a11cb;
+}
+
+.container {
+  width: 90%;
+  margin: auto;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+}
+
+footer {
+  margin-top: 30px;
+  font-size: 14px;
+  color: #aaa;
+}
+
+
+/* Banner Featured Section */
+.banner-featured {
+    display: flex;
+    flex-direction: column;
+    gap: 50px;
+    margin: 40px auto;
+    max-width: 1200px;
+}
+.banner {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 50px;
+    border-radius: 20px;
+    background: linear-gradient(135deg, #1a1a1a, #2c2c2c);
+    box-shadow: 0 8px 25px rgba(0,0,0,0.5);
+    color: white;
+}
+.banner-text {
+    flex: 1;
+    padding-right: 30px;
+}
+.banner-text h1 {
+    font-size: 36px;
+    margin-bottom: 15px;
+}
+.banner-text .tagline {
+    font-size: 20px;
+    color: #ff1744;
+    margin-bottom: 15px;
+    font-weight: bold;
+}
+.banner-text .desc {
+    font-size: 16px;
+    margin-bottom: 15px;
+    color: #ddd;
+}
+.banner-text .price {
+    font-size: 18px;
+    margin-bottom: 20px;
+}
+.banner-text .price span {
+    font-size: 22px;
+    font-weight: bold;
+    color: #fff;
+}
+.banner-buttons .btn {
+    display: inline-block;
+    padding: 12px 24px;
+    margin-right: 15px;
+    border-radius: 8px;
+    font-weight: bold;
+    text-decoration: none;
+    transition: all 0.3s ease;
+}
+.banner-buttons .btn.buy {
+    background: #ff1744;
+    color: white;
+}
+.banner-buttons .btn.buy:hover {
+    background: #d50032;
+}
+.banner-buttons .btn.learn {
+    background: transparent;
+    border: 2px solid white;
+    color: white;
+}
+.banner-buttons .btn.learn:hover {
+    background: white;
+    color: #111;
+}
+.banner-img {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+}
+.banner-img img {
+    max-width: 400px;
+    border-radius: 15px;
+    transition: transform 0.3s ease;
+}
+.banner-img img:hover {
+    transform: scale(1.05);
+}
